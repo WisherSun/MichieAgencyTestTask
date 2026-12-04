@@ -7,9 +7,6 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="hero__glow" aria-hidden="true" />
-      <svg className="hero__line" viewBox="0 0 1440 846" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M40 686 L1440 216" />
-      </svg>
 
       <div className="container hero__inner">
         <div className="hero__content">
