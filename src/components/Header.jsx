@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Logo, Chevron, Globe, Burger } from './Icons.jsx';
+import { Chevron, Globe, Burger } from './Icons.jsx';
 
 const NAV = ['Solutions', 'How It Works', 'Prop Tech', 'Pricing', 'Resources', 'Company'];
 
@@ -10,8 +10,7 @@ export default function Header() {
     <header className="header">
       <div className="container header__inner">
         <a href="#" className="logo" aria-label="propaccount home">
-          <Logo />
-          <span>propaccount</span>
+          <img src="/propaccount-logo.svg" alt="propaccount" width="184" height="30" />
         </a>
 
         <nav className={`nav ${open ? 'nav--open' : ''}`} aria-label="Main">

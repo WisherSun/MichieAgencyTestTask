@@ -1,10 +1,3 @@
-export const Logo = () => (
-  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-    <path d="M0 0h32v8L14 32H5l14-22H8v8H0z" fill="#fff" />
-    <path d="M24 14l8-6v24h-8z" fill="#fff" />
-  </svg>
-);
-
 export const Chevron = () => (
   <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
     <path d="M2 4l3 3 3-3z" fill="currentColor" />
